@@ -7,8 +7,7 @@ if (browserType !== "chrome" && browserType !== "firefox") {
   process.exit(1);
 }
 
-const read = (file) =>
-  JSON.parse(fs.readFileSync(path.join(__dirname, file)));
+const read = (file) => JSON.parse(fs.readFileSync(path.join(__dirname, file)));
 
 const base = read("manifest.base.json");
 const chromeOverrides = read("manifest.chrome.json");
